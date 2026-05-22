@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+pydantic-settings
+sentence-transformers
+faiss-cpu
+PyMuPDF
+sqlalchemy
+numpy
+tiktoken
+python-multipart
+orjson
+aiofiles
+duckduckgo-search
